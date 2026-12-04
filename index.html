@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Beyond What We Can See</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        
+<header>
+    <h1>Beyond What We Can See</h1>
+</header>
+
+<nav>
+    <a href="#universe">The Universe</a>
+    <a href="#light">Hidden Light</a>
+    <a href="#facts">Fun Facts</a>
+</nav>
+
+<section id="universe">
+    <h2>The Universe</h2>
+    <p>The universe is about 13.8 billion years old. It has billions of galaxies, and each galaxy has billions of stars. Most of it is too far, too faint, or too strange for us to see directly.</p>
+</section>
+
+<section id="light">
+    <h2>Hidden Light</h2>
+    <p>Our eyes only see visible light. Click a button to learn about a kind of light we can’t see.</p>
+
+    <button onclick="showLight('infrared')">Infrared</button>
+    <button onclick="showLight('radio')">Radio</button>
+    <button onclick="showLight('xray')">X-ray</button>
+
+    <div class="box" id="light-info">
+    <img id="light-img" src="images/infrared.jpg" alt="Space seen in infrared light">
+    <p id="light-text">Pick a button above.</p>
+    </div>
+</section>
+
+<section id="facts">
+    <h2>Fun Facts</h2>
+    <div class="box" id="fact">Click the button to get a fact!</div>
+    <button onclick="newFact()">New fact</button>
+</section>
+
+
+<footer>
+    <p>MEMBERS: Barrameda, Rogers, Ortiz, Bandales, Rance</p>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
+
